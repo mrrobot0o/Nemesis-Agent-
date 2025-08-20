@@ -1,0 +1,22 @@
+opencv-python
+numpy
+mediapipe
+tensorflow
+pyautogui
+scipy
+scikit-learn
+joblib
+pyserial
+keyboard
+mouse
+pynput
+psutil
+pyttsx3
+cryptography
+transformers
+torch
+soundfile
+pybci
+
+# Platform-specific dependencies
+pywin32; platform_system == "Windows"
